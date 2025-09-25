@@ -80,7 +80,7 @@ body {
   color: #71767b;
 }
 
-@media (max-width: 710px) {
+@media (max-width: 768px) {
   .right-sidebar {
     display: none;
   }
@@ -92,10 +92,32 @@ body {
   }
   .twitter-layout {
     display: grid;
-    grid-template-columns: 60px minmax(0, 650px);
+    grid-template-columns: 60px minmax(0, 708px);
   }
   .left-nav {
     align-self: start;
     font-size: 20px;
   }
+}
+
+@media (max-width: 600px) {
+  /* Layout Móvil: Columna de Nav (pequeña) y Feed (el resto) */
+  .twitter-layout {
+    grid-template-columns: 88px 1fr;
+    gap: 0;
+  }
+  .left-nav {
+    width: 88px;
+  }  
+  .tw-followCard-homeUser {
+    width: auto;
+    padding: 12px;
+  }
+  
+  .main-feed {
+    border: none;
+  }
+  .tw-postCard{
+    padding: 0;
+  } 
 }

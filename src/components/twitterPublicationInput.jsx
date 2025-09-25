@@ -41,8 +41,7 @@ const TwitterPublicationInput = () => {
             </div>
           ))}
         </div>
-
-        <button className="tw-post-button">Postear</button>
+        <span className="tw-post-buttonC"><button className="tw-post-button">Postear</button></span> 
       </div>
     </div>
   );

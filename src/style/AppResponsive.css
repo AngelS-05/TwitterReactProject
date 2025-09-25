@@ -1,4 +1,4 @@
-@media (max-width: 710px) {
+@media (max-width: 768px) {
     .tw-navbar {
         position: sticky;
         display: flex;
@@ -8,7 +8,6 @@
         padding: 0;
         margin: 0;
         max-height: 100vh;
-        overflow-y: auto;
     }
     .tw-navbar-links {
         display: flex;
@@ -43,5 +42,14 @@
     }
     .tw-followCard-avatar{
         margin-right: 10px;
+        margin-top: 10px;
+    }
+    .tw-composer-bottom{
+        display: none;
+    }
+    .tw-publication-composer{
+        padding: 25px  25px;
+        margin: 0;
     }
 }
+
