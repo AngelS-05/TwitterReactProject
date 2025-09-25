@@ -37,8 +37,8 @@
   opacity: 0.6;
 }
 .tw-followCard-avatar {
-  width: 42px;
-  height: 42px;
+  width: 40px;
+  height: 40x;
   border-radius: 1000px;
   margin-left: 13px;
 }
@@ -116,19 +116,30 @@
   align-items: flex-start;
   margin-right: 30px;
 }
-.tw-navbar a {
+.tw-navbar-links a {
   text-decoration: none;
   display: inline-flex;
   color: white;
-  gap: 20px;
-  padding: 10px 20px;
+  gap: 15px;
+  padding: 5px 20px;
   align-items: center;
   border-radius: 9999px;
 }
 .tw-navbar-logo {
   font-size: 1.9rem;
   border-radius: 50%;
-  padding: 10px;
+  gap: 15px;
+  padding: 10px 10px;
+  align-items: center;
+  border-radius: 9999px;
+}
+.tw-navbar-logo span{
+  padding: 8px;
+  border-radius: 50%;
+}
+.tw-navbar-logo span:hover{
+  cursor: pointer;
+  background-color: #1414148c;
 }
 .tw-navbar a:hover {
   background-color: #1414148c;
@@ -141,11 +152,13 @@
   border: none;
   border-radius: 90px;
   font-weight: bolder;
-  padding: 10px 78px;
+  padding: 15px 78px;
   margin-left: 7px;
   cursor: pointer;
-  height: 8vh;
-  margin-top: 12px;
+  margin-top: 10px; ;
+}
+.tw-mobilebtnPost{
+  display: none;
 }
 .tw-followCard-homeUser {
   display: flex;
@@ -154,8 +167,7 @@
   font-size: 0.8rem;
   justify-content: start;
   height: 10vh;
-  margin-top: 40px;
-  padding: 10px 5px 10px 3px;
+  padding: 10px 5px 30px 3px;
 }
 .tw-followCard-homeUser:hover {
   cursor: pointer;
@@ -619,7 +631,7 @@
 .tw-feed-tabs {
   display: flex;
   border-bottom: 1px solid #2f3336;
-  background-color: rgba(0, 0, 0, 0.85);
+  background-color: rgba(0, 0, 0, 0.281);
   backdrop-filter: blur(12px);
   position: sticky;
   top: 0;

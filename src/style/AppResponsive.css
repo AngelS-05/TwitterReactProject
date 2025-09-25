@@ -1,0 +1,47 @@
+@media (max-width: 710px) {
+    .tw-navbar {
+        position: sticky;
+        display: flex;
+        flex-direction: column;
+        width: 100px; /* o el ancho que prefieras para solo iconos */
+        align-items: center;
+        padding: 0;
+        margin: 0;
+        max-height: 100vh;
+        overflow-y: auto;
+    }
+    .tw-navbar-links {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+        gap: 10px;
+    }
+    .tw-navbar-links a {
+        justify-content: center;
+        padding: 10px 0;
+        width: 100%;
+    }
+    .nav-text {
+        display: none;
+    }
+    .tw-btnPost {
+        display: none;
+    }
+    .tw-followCard-info-homeUser {
+        display: none;
+    }
+    .tw-mobilebtnPost{
+        display: flex;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        align-items: center;
+        justify-content: center;
+        font-size: 1em;
+        border: none;
+    }
+    .tw-followCard-avatar{
+        margin-right: 10px;
+    }
+}

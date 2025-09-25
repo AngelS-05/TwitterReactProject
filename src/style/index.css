@@ -79,3 +79,23 @@ body {
   font-size: 13px;
   color: #71767b;
 }
+
+@media (max-width: 710px) {
+  .right-sidebar {
+    display: none;
+  }
+  .tw-AppgrokSection {
+    display: none;
+  }
+  .tw-AppChatSection {
+    display: none;
+  }
+  .twitter-layout {
+    display: grid;
+    grid-template-columns: 60px minmax(0, 650px);
+  }
+  .left-nav {
+    align-self: start;
+    font-size: 20px;
+  }
+}

@@ -1,4 +1,5 @@
 import "./style/App.css";
+import "./style/AppResponsive.css"
 import React, { useState } from "react";
 import TwitterFollowCard from "./components/twitterFollowCard.jsx";
 import TwitterNavbar from "./components/twitterNavBar.jsx";
@@ -121,14 +122,14 @@ const App = () => {
       </div>
 
       {/* --- ELEMENTOS FLOTANTES (FUERA DEL GRID) --- */}
-      <section>
+      <section className="tw-AppgrokSection">
         <TwitterGrokButton
           isGrokVisible={isGrokVisible}
           onToggleGrok={handleToggleGrok}
           isChatExpanded={isChatExpanded}
         />
       </section>
-      <section>
+      <section className="tw-AppChatSection">
         <TwitterChatSection
           isExpanded={isChatExpanded}
           onToggleExpansion={handleToggleChat}
