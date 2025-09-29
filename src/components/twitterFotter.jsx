@@ -10,7 +10,7 @@ const TwitterFotter = () => {
                 <a href="#">Más opciones ···</a>
             </section>
             <div className="copyright">
-                <span>© 2025 X Corp.</span>
+                <span>© 2025 AS.</span>
             </div>
         </>
     )
